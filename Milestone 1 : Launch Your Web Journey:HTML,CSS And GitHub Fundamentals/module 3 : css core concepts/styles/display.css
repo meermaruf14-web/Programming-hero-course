@@ -1,0 +1,21 @@
+article{
+    background-color:rgb(193, 193, 226);
+    BORDER:10PX solid black;
+}
+h2{
+    text-align:center;
+}
+#second-article{
+    /* display:none; */
+    background-color:rgb(202, 165, 224);
+    /* visibility:hidden; */
+    /*this is for hidden */
+}
+span{
+    color:rgb(121, 50, 50);
+    display:block;
+    border:2px solid red;
+    /* display:inline; */
+    height: 20px;
+    width: 150px;
+}

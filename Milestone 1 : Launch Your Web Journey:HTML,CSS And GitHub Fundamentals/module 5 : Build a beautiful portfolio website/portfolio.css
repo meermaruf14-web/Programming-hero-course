@@ -1,0 +1,33 @@
+*{
+    padding:0%;
+    /* margin:0%; */
+}
+nav{
+    background-color: #fdf0f0;
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    padding:5px;
+    border:2px solid rgb(152, 220, 238);
+}
+
+ul{
+    list-style: none;
+    padding: 10px;
+    display:flex;
+    gap: 10px; 
+    
+   
+}
+li, a{
+    text-decoration: none;
+    background-color:azure;
+    padding:10px;
+    color:black;
+    border-radius:6px;
+
+               
+}
+h1{
+    padding: 10px;
+}

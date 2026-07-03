@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic HTML Example</title>
+    <meta name="description" content="Example page demonstrating semantic HTML elements">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.5; padding: 1rem; }
+        header, nav, main, section, article, aside, footer { display: block; margin-bottom: 1rem; }
+        nav ul { 
+            list-style: none;
+            padding:15px;
+            border:#0366d6 1px solid;
+            display:inline-flex;
+            gap: 3rem; 
+        
+           }
+        nav a { text-decoration: none; color: #0366d6; }
+        figure img { max-width: 300px; height: auto; display: block; }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h1>Welcome to Semantic HTML</h1>
+        <p>Small example demonstrating semantic elements and structure.</p>
+        
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+ 
+
+    <main>
+        <section id="home">
+            <h2>Getting Started</h2>
+            <p>
+                <strong>Bold text</strong>, <em>emphasized text</em>, and <small>small print</small> demonstrate inline semantics.
+            </p>
+            <ol>
+                <li>First ordered item</li>
+                <li>Second ordered item</li>
+                <li>Third ordered item</li>
+            </ol>
+            <ul>
+                <li>First unordered item</li>
+                <li>Second unordered item</li>
+                <li>Third unordered item</li>
+            </ul>
+        </section>
+
+        <section id="about">
+            <h2>About This Page</h2>
+            <article>
+                <h3>Article Title</h3>
+                <p>This is an example <em>article</em> element holding independent content.</p>
+            </article>
+            <aside>
+                <h4>Related</h4>
+                <p>Useful links and notes can go in an aside.</p>
+            </aside>
+        </section>
+
+        <section id="media">
+            <h2>Images & Figures</h2>
+            <figure>
+                <img src="" alt="Example image">
+                <figcaption>Example image caption describing the figure.</figcaption>
+            </figure>
+        </section>
+
+        <section id="links">
+            <h2>Links</h2>
+            <p><a href="#home">Jump to Home</a> — <a href="#about">Learn more</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Example — <a href="#contact">Contact</a></p>
+    </footer>
+
+</body>
+</html>
+</html>
